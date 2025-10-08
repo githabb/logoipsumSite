@@ -465,11 +465,17 @@ body {
     text-align: center;
     transition: transform 0.5s ease;
     transform: translateY(-300%);
+    height: 0;
+    overflow: hidden;
   }
 
   .menu__list.active {
     transform: translateY(0%);
     transition: transform 0.5s ease;
+    height: 100vh;
+    overflow: auto;
+    top: 65px; 
+    
   }
 
   .menu__list-link {
@@ -496,6 +502,9 @@ body {
 }
 
 @media (max-width: 440px) {
+    .premium {
+        width: 330px;
+    }
     .pricing__decor {
         gap: 80px;
     }
